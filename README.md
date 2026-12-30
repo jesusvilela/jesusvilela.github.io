@@ -62,11 +62,11 @@ Authorship and credit must be checked per repository. The programme is human-dir
 
 <p align="center"><sub>Quiet systems · explicit obligations · claims another reader can inspect.</sub></p>
 
-## October 2026 public entry points
+## 30 December 2026 public entry points
 
 The homepage foregrounds six source-linked investigations, with three further language and computation studies in the curated index. The distinction between formal proof, measurement, hypothesis and editorial work remains visible:
 
-- [Tenth Discriminant](https://github.com/Dojo-1/tenth-discriminant): Lean-checked strict actual-field discriminant bound below 47 billion, with independent human semantic review open.
+- [Tenth Discriminant](https://github.com/Dojo-1/tenth-discriminant): For imaginary quadratic fields of class number one, the strict bound on the absolute discriminant is 256⁴ on main and 873,600,000 on the [research branch](https://github.com/Dojo-1/tenth-discriminant/blob/97b3dbbae2a873ba9a63a77fd8659c18646636e6/RESEARCH_NOW.md) ([focused Lean check](https://github.com/Dojo-1/tenth-discriminant/actions/runs/52519706889)). Independent human review remains open.
 - [Connection Laplacian](https://github.com/jesusvilela/connection_laplacian_lean): checked finite-graph kernel and spectral statements, not blanket assertions about every geometric setting.
 - [Cryptid verifier](https://github.com/Dojo-1/cryptid-verifier): exact formal criteria and bounded reachability, not solved non-halting problems.
 - [IGBundle-LLM](https://github.com/jesusvilela/IGBundle-LLM): geometric-adapter experiments with corrections, controls and no established general superiority.
@@ -74,6 +74,18 @@ The homepage foregrounds six source-linked investigations, with three further la
 - [A Synopsis of Results](https://github.com/Dojo-1/A-Synopsis-of-Results-in-Pure-Applied-and-Computational-Mathematics): five-volume editorial atlas with 5,000 records; the distributed snapshot is not the complete reproducible registry.
 
 The curated index also includes [λSAT](https://github.com/jesusvilela/lambda-sat-solver), [§-LANG S1](https://github.com/jesusvilela/-lang.s1), and [Trasgo §1](https://github.com/jesusvilela/trasgo), each with its own formal, measured or semantic evidence limits.
+
+### Further reading
+
+- [Lemma W · Octonion bracketings](https://github.com/Dojo-1/Lemma-W-count-determinant-witness-) (Manuscript + finite checks). When do two ways of bracketing the same word give the same polynomial map? A determinant witness connects that question to paths of single reassociations.
+- [Collision primes on J₀(23)](https://github.com/Dojo-1/J0-23-collision-primes) (Arithmetic + data). A prime can give two conjugate forms the same eigenvalue. The first density model failed. Its exploratory successor predicted 914.9 collisions in a held-out range where 909 occurred.
+- [GLₙ · Moving frames](https://github.com/jesusvilela/gln/tree/main/MovingFrames) (Fork · Lean). Two places above a split prime can disappear into a single sum. Filtering by ideal before summing preserves the distinction. Reconstruction requires those labelled coefficients.
+- [HypercomplexBrain](https://github.com/Dojo-1/hypercomplexbrain) (Research prototype). What can two local models agree on when their geometries differ? Worldlets specify what each model observes. Tendrils describe how information travels between them.
+- [braintop](https://github.com/jesusvilela/braintop) (Visual exploration). Explore how a concept and its neighbours move across layers of a 3D graph. The view makes geometric choices inspectable. Their semantic interpretation remains open.
+- [IEANTN · Claim graphs](https://github.com/jesusvilela/IEANTN) (Fork · transaction tests). A claim can depend on a changing chain of estimates. Tests in this fork ask whether the graph detects a file being replaced and restored during a read.
+- [GNU Prolog · Rust runtime](https://github.com/Dojo-1/gprolog) (Fork · differential tests). Can a new runtime preserve the answers of an older one? Compare the Rust implementation with reference Prolog systems on the same queries.
+- [Sionna · Receiver frames](https://github.com/jesusvilela/sionna/pull/1) (Fork · MIMO tests). Change coordinates at a receiver and transform the channel and noise along with them. The tests check whether the likelihood metrics survive.
+- [Faiss · e-means](https://github.com/jesusvilela/faiss/pull/5) (Fork · NumPy API). Which cluster received each vector? This contribution lets callers retain assignment labels during accumulation and tests the resulting interface.
 
 **Research stance.** The author provides questions, conceptual architecture, prioritization and direction; AI systems assist in derivation, formalization, implementation and verification. These roles are not independent peer review. Claims must be read at the scale of their actual theorem, measurement, hypothesis or semantic object.
 

@@ -74,7 +74,7 @@
     <section id="now" class="current-work" aria-labelledby="now-title">
       <header class="current-work-head">
         <div>
-          <p class="kicker">October 2026 · selected public investigations</p>
+          <p class="kicker">30 December 2026 · selected public investigations</p>
           <h2 id="now-title">Questions still in motion.</h2>
         </div>
         <p>Open questions, machine-checked statements, computational experiments and corrections. Each investigation has a source and a boundary: what the evidence establishes, and what remains to be examined.</p>
@@ -83,8 +83,8 @@
         <a class="work-card" href="https://github.com/Dojo-1/tenth-discriminant">
           <span class="work-meta"><span>01 · number theory</span><span>Lean statement · review open</span></span>
           <h3>Can arithmetic and geometry constrain the same integer?</h3>
-          <p><strong>The Tenth Discriminant.</strong> A checked Lean endpoint gives a strict 47-billion bound on the actual discriminant of imaginary quadratic class-number-one fields. Independent semantic review remains open; this is not a Siegel-zero theorem.</p>
-          <small>Inspect the theorem and reconstruction ↗</small>
+          <p><strong>The Tenth Discriminant.</strong> For imaginary quadratic fields of class number one, Lean gives |disc(K)| &lt; 4,294,967,296 on main. Phase 516 on the research branch lowers that bound to 873,600,000. Independent mathematical review remains open.</p>
+          <small>Read the main theorem ↗</small>
         </a>
         <a class="work-card" href="https://github.com/jesusvilela/connection_laplacian_lean">
           <span class="work-meta"><span>02 · geometric graph theory</span><span>Lean proofs · scoped statements</span></span>
@@ -128,11 +128,12 @@
         </div>
         <p>Selection requires a substantive research question, inspectable methods or formal artifacts, and an honest account of what remains open. Experimental, semantic and editorial work may appear, but none is silently promoted to proof or external peer review. New repositories do not enter this index automatically.</p>
       </header>
+      <p class="work-footnote"><strong>Tenth Discriminant</strong> · Compare the <a href="https://github.com/Dojo-1/tenth-discriminant/blob/main/lean/TenthDiscriminant/Phase408Field256Candidate.lean">main theorem</a> with the <a href="https://github.com/Dojo-1/tenth-discriminant/actions/runs/52519706889">Phase 516 Lean check</a>. <a href="https://github.com/Dojo-1/tenth-discriminant/blob/97b3dbbae2a873ba9a63a77fd8659c18646636e6/RESEARCH_NOW.md">Phase 518</a> connects scalar estimates to a Gram matrix. Certifying the shell count remains open.</p>
       <div class="research-filters" role="group" aria-label="Filter public research repositories">
         <button class="active" type="button" data-research-filter="all" aria-pressed="true">all curated</button>
         <button type="button" data-research-filter="analytic" aria-pressed="false">geometry</button>
-        <button type="button" data-research-filter="algebraic" aria-pressed="false">proof</button>
-        <button type="button" data-research-filter="architectural" aria-pressed="false">languages / atlas</button>
+        <button type="button" data-research-filter="algebraic" aria-pressed="false">mathematics</button>
+        <button type="button" data-research-filter="architectural" aria-pressed="false">systems / atlas</button>
         <button type="button" data-research-filter="boundary" aria-pressed="false">verification</button>
       </div>
       <p id="research-index-status" class="research-index-status" aria-live="polite">Checking curated research sources…</p>

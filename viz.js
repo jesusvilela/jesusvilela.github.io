@@ -18,7 +18,7 @@
   // Research-grade here does NOT mean peer-reviewed or mathematically proved.
   // Do not auto-promote newly discovered GitHub repositories.
   const curatedResearch = [
-    { key: "dojo-1/tenth-discriminant", url: "https://github.com/Dojo-1/tenth-discriminant", name: "The Tenth Discriminant", type: "algebraic", evidence: "Lean statement · human review open", description: "Arithmetic and geometry applied to one determinant; a checked 47-billion field endpoint with independent semantic review still outstanding." },
+    { key: "dojo-1/tenth-discriminant", url: "https://github.com/Dojo-1/tenth-discriminant", name: "The Tenth Discriminant", type: "algebraic", evidence: "Lean statement · human review open", description: "Arithmetic and geometry applied to one determinant; the research branch sharpens the field bound from 256⁴ to 873,600,000. Independent review remains open." },
     { key: "jesusvilela/connection_laplacian_lean", url: "https://github.com/jesusvilela/connection_laplacian_lean", name: "Connection Laplacian · Lean", type: "algebraic", evidence: "Lean proofs · stated assumptions", description: "Finite-graph Z/2 connection-Laplacian kernel and spectral statements, with audited formalization and explicit transfer obligations." },
     { key: "dojo-1/cryptid-verifier", url: "https://github.com/Dojo-1/cryptid-verifier", name: "Cryptid verifier", type: "boundary", evidence: "Lean reductions · open problems", description: "Machine-level halting criteria and bounded L17 results. The non-halting questions remain unresolved." },
     { key: "jesusvilela/lambda-sat-solver", url: "https://github.com/jesusvilela/lambda-sat-solver", name: "λSAT", type: "algebraic", evidence: "Certificates · bounded benchmarks", description: "Certificate-checked SAT experiments and hypotheses about structured hardness; benchmark comparisons remain scope-specific." },
@@ -26,7 +26,16 @@
     { key: "dojo-1/esmf-0-mathematical-genesis", url: "https://github.com/Dojo-1/ESMF-0-Mathematical-Genesis", name: "ESMF-0 · Mathematical Genesis", type: "analytic", evidence: "Controls · open hypotheses", description: "Experiments in adaptive topology and geometric transport. No demonstrated semantic emergence or biological brain model." },
     { key: "dojo-1/a-synopsis-of-results-in-pure-applied-and-computational-mathematics", url: "https://github.com/Dojo-1/A-Synopsis-of-Results-in-Pure-Applied-and-Computational-Mathematics", name: "A Synopsis of Results", type: "architectural", evidence: "Editorial research atlas · audit limits", description: "Five volumes and 5,000 classified records, not 5,000 original proofs; public PDFs lack the underlying machine-readable registry." },
     { key: "jesusvilela/-lang.s1", url: "https://github.com/jesusvilela/-lang.s1", name: "§-LANG / S1", type: "architectural", evidence: "Bounded executable core · semantic programme", description: "A testable core and sectional language specification. Passing structural checks does not prove the larger mathematical programme." },
-    { key: "jesusvilela/trasgo", url: "https://github.com/jesusvilela/trasgo", name: "Trasgo §1", type: "architectural", evidence: "Experimental codec · recorded evaluations", description: "Context compression and typed state-transition experiments, with finite evaluations and explicit model-conformance limits." }
+    { key: "jesusvilela/trasgo", url: "https://github.com/jesusvilela/trasgo", name: "Trasgo §1", type: "architectural", evidence: "Experimental codec · recorded evaluations", description: "Context compression and typed state-transition experiments, with finite evaluations and explicit model-conformance limits." },
+    {"key":"dojo-1/lemma-w-count-determinant-witness-","url":"https://github.com/Dojo-1/Lemma-W-count-determinant-witness-","name":"Lemma W · Octonion bracketings","type":"algebraic","evidence":"Manuscript + finite checks","description":"When do two ways of bracketing the same word give the same polynomial map? A determinant witness connects that question to paths of single reassociations."},
+    {"key":"dojo-1/j0-23-collision-primes","url":"https://github.com/Dojo-1/J0-23-collision-primes","name":"Collision primes on J₀(23)","type":"algebraic","evidence":"Arithmetic + data","description":"A prime can give two conjugate forms the same eigenvalue. The first density model failed. Its exploratory successor predicted 914.9 collisions in a held-out range where 909 occurred."},
+    {"key":"jesusvilela/gln","url":"https://github.com/jesusvilela/gln/tree/main/MovingFrames","name":"GLₙ · Moving frames","type":"algebraic","evidence":"Fork · Lean","description":"Two places above a split prime can disappear into a single sum. Filtering by ideal before summing preserves the distinction. Reconstruction requires those labelled coefficients."},
+    {"key":"dojo-1/hypercomplexbrain","url":"https://github.com/Dojo-1/hypercomplexbrain","name":"HypercomplexBrain","type":"analytic","evidence":"Research prototype","description":"What can two local models agree on when their geometries differ? Worldlets specify what each model observes. Tendrils describe how information travels between them."},
+    {"key":"jesusvilela/braintop","url":"https://github.com/jesusvilela/braintop","name":"braintop","type":"analytic","evidence":"Visual exploration","description":"Explore how a concept and its neighbours move across layers of a 3D graph. The view makes geometric choices inspectable. Their semantic interpretation remains open."},
+    {"key":"jesusvilela/ieantn","url":"https://github.com/jesusvilela/IEANTN","name":"IEANTN · Claim graphs","type":"boundary","evidence":"Fork · transaction tests","description":"A claim can depend on a changing chain of estimates. Tests in this fork ask whether the graph detects a file being replaced and restored during a read."},
+    {"key":"dojo-1/gprolog","url":"https://github.com/Dojo-1/gprolog","name":"GNU Prolog · Rust runtime","type":"architectural","evidence":"Fork · differential tests","description":"Can a new runtime preserve the answers of an older one? Compare the Rust implementation with reference Prolog systems on the same queries."},
+    {"key":"jesusvilela/sionna","url":"https://github.com/jesusvilela/sionna/pull/1","name":"Sionna · Receiver frames","type":"boundary","evidence":"Fork · MIMO tests","description":"Change coordinates at a receiver and transform the channel and noise along with them. The tests check whether the likelihood metrics survive."},
+    {"key":"jesusvilela/faiss","url":"https://github.com/jesusvilela/faiss/pull/5","name":"Faiss · e-means","type":"architectural","evidence":"Fork · NumPy API","description":"Which cluster received each vector? This contribution lets callers retain assignment labels during accumulation and tests the resulting interface."},
   ];
   const curatedByName = new Map(curatedResearch.map((entry) => [entry.key, entry]));
   const curatedHubModels = new Set(["jesusvilela/manifoldgl"]); // Research execution artifact, not an independent result.
@@ -38,7 +47,7 @@
     node(2, 0, 1, -.1, "analytic", "Geometric AI experiments", "Geometry as a hypothesis to measure, challenge or revise—not a demonstrated cognitive mechanism."),
     node(3, 0, 1, 1.35, "architectural", "Languages and research atlas", "Specifications, contextual translation and editorial dependencies; semantics do not upgrade proof."),
     node(4, 0, 1, 2.65, "boundary", "Adversarial verification", "Machine-level reductions, corrected interpretations and open halting questions."),
-    node(5, 1, 2, -1.95, "algebraic", "Tenth Discriminant", "Lean-checked 47-billion field endpoint; external semantic reconstruction remains open.", "https://github.com/Dojo-1/tenth-discriminant"),
+    node(5, 1, 2, -1.95, "algebraic", "Tenth Discriminant", "Main proves a bound of 256⁴. Phase 516 lowers it to 873,600,000 on the research branch.", "https://github.com/Dojo-1/tenth-discriminant"),
     node(6, 1, 2, -1.3, "algebraic", "Connection Laplacian", "Lean kernel and spectral results, with declared formal scope.", "https://github.com/jesusvilela/connection_laplacian_lean"),
     node(7, 1, 2, -.77, "algebraic", "λSAT", "Certificate-checked SAT frames and scoped hardness experiments.", "https://github.com/jesusvilela/lambda-sat-solver"),
     node(8, 2, 2, -.1, "analytic", "IGBundle-LLM", "Geometric adapters, negative controls and corrected evidence.", "https://github.com/jesusvilela/IGBundle-LLM"),
@@ -221,7 +230,7 @@
     if (!list || !status) return;
     const visible = repos.filter((repo) => filter === "all" || repo.type === filter);
     status.textContent = `${visible.length} ${filter === "all" ? "curated research entries" : `${filter} research entries`} shown · evidence-led selection${status.dataset.partial ? " · source metadata partly unavailable" : ""}`;
-    list.innerHTML = visible.map((repo) => `<a class="research-item" href="${escapeHtml(repo.url)}"><span class="research-item-meta"><span>${escapeHtml(repo.type)}</span><span>${escapeHtml(repo.evidence || "research")}</span></span><strong>${escapeHtml(repo.name)}</strong><p>${escapeHtml(repo.description || "Public source artifact. Scope and evidence live with the repository.")}</p><small>open source artifact ↗</small></a>`).join("") || "<p>Nothing in this research lane is public yet.</p>";
+    list.innerHTML = visible.map((repo) => `<a class="research-item" href="${escapeHtml(repo.url)}"><span class="research-item-meta"><span>${escapeHtml(repo.type)}</span><span>${escapeHtml(repo.evidence || "research")}</span></span><strong>${escapeHtml(repo.name)}</strong><p>${escapeHtml(repo.description || "Public source artifact. Scope and evidence live with the repository.")}</p><small>inspect source ↗</small></a>`).join("") || "<p>Nothing in this research lane is public yet.</p>";
   }
 
   async function listPublicRepos(owner, kind) {
@@ -230,12 +239,13 @@
     for (let page = 1; page <= 5; page++) {
       const endpoint = kind === "org" ? "orgs" : "users";
       const response = await fetch(`https://api.github.com/${endpoint}/${owner}/repos?sort=updated&per_page=100&page=${page}`, {
+        credentials: "omit",
         headers: { Accept: "application/vnd.github+json" }
       });
       if (!response.ok) throw new Error(`Public GitHub metadata unavailable: ${owner}`);
       const payload = await response.json();
       if (!Array.isArray(payload)) throw new Error("GitHub public metadata malformed");
-      found.push(...payload.filter((repo) => !repo.fork && !repo.archived && !repo.private && repo.visibility !== "internal"));
+      found.push(...payload.filter((repo) => repo?.visibility === "public" && repo.private === false && !repo.archived));
       if (payload.length < 100) break;
     }
     return found;
@@ -306,7 +316,7 @@
     liveState.className = "live-state cached";
     const [github, huggingface] = await Promise.all([fetchGitHubRepos(), fetchHuggingFace()]);
     publicCache = { github, huggingface };
-    renderResearchIndex(github);
+    renderResearchIndex(github, document.querySelector('[data-research-filter][aria-pressed="true"]')?.dataset.researchFilter || "all");
     const pulse = document.querySelector("#pulse-date");
     if (pulse) pulse.textContent = `refreshed ${new Date().toLocaleTimeString()}`;
     return publicCache;
