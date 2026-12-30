@@ -1,319 +1,49 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark light" />
-  <title>Jesús Vilela · Mathematics, geometric AI &amp; research systems</title>
-  <meta name="description" content="Jesús Vilela: independent research at the intersection of mathematics, geometric AI, formal verification and computational systems. Explore current questions, public evidence and open problems." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Jesús Vilela · Questions across mathematics and AI" />
-  <meta property="og:description" content="What remains true when the representation changes? Public proofs, experiments and open questions from Jesús Vilela and Dojo-1." />
-  <meta property="og:url" content="https://jesusvilela.github.io/" />
-  <meta name="theme-color" content="#080b12" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23e8dcc2' stroke-width='8' stroke-linecap='round' stroke-dasharray='125 30'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesús Vilela · Dojo-1 — Research atlas</title>
+<meta name="description" content="Independent research by Jesús Vilela. Explore mathematics, geometric AI and formal verification through questions, relationships, revisions and evidence.">
+<meta name="theme-color" content="#101211">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="identity-mark.svg">
+<link rel="stylesheet" href="style.css?v=4">
+<script defer src="hero-universe.js?v=4"></script>
+<script defer src="science.js?v=4"></script>
+<script defer src="viz.js?v=4"></script>
 </head>
 <body>
-  <main class="page-shell">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="kicker">静けさ · adversarial clarity · geometric systems</p>
-        <p class="identity-line">JESÚS VILELA × DOJO-1</p>
-        <h1 id="hero-title">What remains true when the representation changes?</h1>
-        <p class="lead">I investigate that question across mathematics, geometric AI, formal verification and computational systems. The ideas may travel between representations; the evidence, assumptions and unresolved remainder must travel with them.</p>
-        <p class="hero-byline">Independent researcher · engineering leader · human-directed, AI-assisted research</p>
-        <nav class="actions" aria-label="Primary links">
-          <a href="#now">Current research</a>
-          <a href="#research-index">Browse public work</a>
-          <a href="https://github.com/Dojo-1" rel="me">Dojo-1 on GitHub</a>
-          <a href="#cosmos">Explore the manifold</a>
-        </nav>
-        <div class="hero-coordinates" aria-label="Site orientation">
-          <span>QUESTIONS ↔ REPRESENTATIONS</span>
-          <span>HUMAN DIRECTION ↔ AI ASSISTANCE ↔ EVIDENCE</span>
-        </div>
-      </div>
-
-      <figure class="hero-figure" id="hero-figure" aria-labelledby="hero-figure-caption">
-        <div class="hero-manifold-stage">
-          <canvas id="hero-manifold" role="img" tabindex="-1" aria-label="Interactive 3D conceptual manifold with seven orbiting nodes, nested shells, a luminous centre, and braided ribbons. Drag or use arrow keys to rotate.">An artistic projection of nested shells and intersecting geometric paths.</canvas>
-          <svg class="hero-figure-fallback" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
-            <defs>
-              <radialGradient id="hero-core-glow"><stop offset="0" stop-color="#fff2da" stop-opacity=".9"/><stop offset=".15" stop-color="#c9d5c5" stop-opacity=".4"/><stop offset="1" stop-color="#6a8d92" stop-opacity="0"/></radialGradient>
-              <linearGradient id="hero-orbit-ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8dcc2"/><stop offset=".52" stop-color="#72a8b2"/><stop offset="1" stop-color="#b76e79"/></linearGradient>
-            </defs>
-            <circle cx="200" cy="200" r="143" fill="url(#hero-core-glow)" opacity=".55"/>
-            <g fill="none" stroke="url(#hero-orbit-ink)" stroke-width="1.3">
-              <ellipse cx="200" cy="200" rx="148" ry="76" transform="rotate(-34 200 200)" opacity=".72"/>
-              <ellipse cx="200" cy="200" rx="148" ry="76" transform="rotate(40 200 200)" opacity=".7"/>
-              <ellipse cx="200" cy="200" rx="136" ry="136" transform="rotate(-20 200 200)" opacity=".27"/>
-              <ellipse cx="200" cy="200" rx="112" ry="145" transform="rotate(52 200 200)" opacity=".22"/>
-              <path d="M90 200 C136 72 264 72 310 200 S264 328 200 200 S136 72 90 200" opacity=".48"/>
-            </g>
-            <circle cx="200" cy="200" r="10" fill="#f8f5ef" opacity=".85"/>
-            <g fill="#e8dcc2" opacity=".85"><circle cx="75" cy="135" r="3"/><circle cx="318" cy="155" r="3"/><circle cx="200" cy="62" r="2"/><circle cx="301" cy="281" r="3"/><circle cx="102" cy="286" r="2"/></g>
-          </svg>
-        </div>
-        <figcaption id="hero-figure-caption">
-          <span>UNIVERSE / LOCAL PROJECTION</span>
-          <span>Conceptual geometry · not a proof</span>
-        </figcaption>
-        <button id="hero-motion-toggle" class="hero-motion-toggle" type="button" aria-pressed="false" hidden>Pause motion</button>
-      </figure>
-    </section>
-
-    <section class="panel mantra" aria-label="Research mantra">
-      <span>small kernels</span>
-      <span>explicit falsifiers</span>
-      <span>matched nulls</span>
-      <span>rebuildable evidence</span>
-    </section>
-
-
-    <section id="now" class="current-work" aria-labelledby="now-title">
-      <header class="current-work-head">
-        <div>
-          <p class="kicker">30 December 2026 · selected public investigations</p>
-          <h2 id="now-title">Questions still in motion.</h2>
-        </div>
-        <p>Open questions, machine-checked statements, computational experiments and corrections. Each investigation has a source and a boundary: what the evidence establishes, and what remains to be examined.</p>
-      </header>
-      <div class="work-grid">
-        <a class="work-card" href="https://github.com/Dojo-1/tenth-discriminant">
-          <span class="work-meta"><span>01 · number theory</span><span>Lean statement · review open</span></span>
-          <h3>Can arithmetic and geometry constrain the same integer?</h3>
-          <p><strong>The Tenth Discriminant.</strong> For imaginary quadratic fields of class number one, Lean gives |disc(K)| &lt; 4,294,967,296 on main. Phase 516 on the research branch lowers that bound to 873,600,000. Independent mathematical review remains open.</p>
-          <small>Read the main theorem ↗</small>
-        </a>
-        <a class="work-card" href="https://github.com/jesusvilela/connection_laplacian_lean">
-          <span class="work-meta"><span>02 · geometric graph theory</span><span>Lean proofs · scoped statements</span></span>
-          <h3>What does a twisted connection preserve?</h3>
-          <p><strong>Connection Laplacian.</strong> A machine-checked development for finite graphs, including balanced-component kernel dimensions and exact spectral identities. Generalization beyond the formalized hypotheses remains a separate obligation.</p>
-          <small>Read the checked spine ↗</small>
-        </a>
-        <a class="work-card" href="https://github.com/Dojo-1/cryptid-verifier">
-          <span class="work-meta"><span>03 · computability</span><span>Lean reductions · open halting questions</span></span>
-          <h3>Where does a formal reduction stop short of an answer?</h3>
-          <p><strong>Cryptid verifier.</strong> Exact Lean criteria for selected Turing machines, bounded comparisons and L17 reachability results. The corresponding non-halting questions have not been solved.</p>
-          <small>Trace the proof boundary ↗</small>
-        </a>
-        <a class="work-card" href="https://github.com/jesusvilela/IGBundle-LLM">
-          <span class="work-meta"><span>04 · geometric AI</span><span>Experimental · corrected evidence</span></span>
-          <h3>When, if ever, does geometry help a language model?</h3>
-          <p><strong>IGBundle-LLM.</strong> Fiber-structured adapter experiments, recorded controls and published corrections. The current evidence does not establish a general performance benefit, learned hyperbolicity or efficiency gain.</p>
-          <small>Inspect experiments and correction notice ↗</small>
-        </a>
-        <a class="work-card" href="https://github.com/Dojo-1/ESMF-0-Mathematical-Genesis">
-          <span class="work-meta"><span>05 · mathematical cognition</span><span>Controlled experiments · hypotheses</span></span>
-          <h3>Can distinctions emerge without preassigned labels?</h3>
-          <p><strong>ESMF-0 / Mathematical Genesis.</strong> Adaptive topology, local predictive relations and heterogeneous geometric transports under experimental controls. Semantic emergence has not been demonstrated.</p>
-          <small>Inspect the controls and open questions ↗</small>
-        </a>
-        <a class="work-card" href="https://github.com/Dojo-1/A-Synopsis-of-Results-in-Pure-Applied-and-Computational-Mathematics">
-          <span class="work-meta"><span>06 · mathematical atlas</span><span>Editorial research · audit limits</span></span>
-          <h3>Can a mathematical atlas carry its uncertainty across representations?</h3>
-          <p><strong>A Synopsis of Results.</strong> Five volumes and 5,000 classified records—not 5,000 newly proved theorems. Public editions are readable, but the source registry and verification pipeline are not distributed in this snapshot.</p>
-          <small>Read the editions and availability boundary ↗</small>
-        </a>
-      </div>
-      <p class="work-footnote">Evidence is local to each claim and repository. A conceptual map is not itself a proof, a benchmark or an external peer review.</p>
-    </section>
-
-    <section id="research-index" class="research-index panel" aria-labelledby="research-index-title">
-      <header class="research-index-head">
-        <div>
-          <p class="kicker">research bibliography · editorially curated</p>
-          <h2 id="research-index-title">Follow the questions and the evidence.</h2>
-        </div>
-        <p>Selection requires a substantive research question, inspectable methods or formal artifacts, and an honest account of what remains open. Experimental, semantic and editorial work may appear, but none is silently promoted to proof or external peer review. New repositories do not enter this index automatically.</p>
-      </header>
-      <p class="work-footnote"><strong>Tenth Discriminant</strong> · Compare the <a href="https://github.com/Dojo-1/tenth-discriminant/blob/main/lean/TenthDiscriminant/Phase408Field256Candidate.lean">main theorem</a> with the <a href="https://github.com/Dojo-1/tenth-discriminant/actions/runs/52519706889">Phase 516 Lean check</a>. <a href="https://github.com/Dojo-1/tenth-discriminant/blob/97b3dbbae2a873ba9a63a77fd8659c18646636e6/RESEARCH_NOW.md">Phase 518</a> connects scalar estimates to a Gram matrix. Certifying the shell count remains open.</p>
-      <div class="research-filters" role="group" aria-label="Filter public research repositories">
-        <button class="active" type="button" data-research-filter="all" aria-pressed="true">all curated</button>
-        <button type="button" data-research-filter="analytic" aria-pressed="false">geometry</button>
-        <button type="button" data-research-filter="algebraic" aria-pressed="false">mathematics</button>
-        <button type="button" data-research-filter="architectural" aria-pressed="false">systems / atlas</button>
-        <button type="button" data-research-filter="boundary" aria-pressed="false">verification</button>
-      </div>
-      <p id="research-index-status" class="research-index-status" aria-live="polite">Checking curated research sources…</p>
-      <div id="research-index-list" class="research-index-list" aria-live="polite"></div>
-      <p class="work-footnote">This is a selected portfolio, not a claim that every available repository is original research or authored alone.</p>
-    </section>
-
-    <section id="substrates" class="panel plane-bridge" aria-labelledby="bridge-title" data-bridge-mode="loop">
-      <article class="plane-node github-plane">
-        <p class="kicker">源 · source / proof plane</p>
-        <h2 id="bridge-title">GitHub</h2>
-        <p>Code, theorem footprints, experiments, provenance, correction history, and rebuildable source artifacts.</p>
-        <div class="plane-tags"><span>source</span><span>proof</span><span>tests</span><span>lineage</span></div>
-        <a href="https://github.com/Dojo-1">enter source graph ↗</a>
-      </article>
-
-      <div class="bridge-core" aria-label="Bidirectional research transport">
-        <svg class="bridge-svg" viewBox="0 0 160 360" role="img" aria-label="Source and execution planes connected by research transport paths">
-          <defs>
-            <linearGradient id="bridge-ink" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#e8dcc2"/>
-              <stop offset=".5" stop-color="#72a8b2"/>
-              <stop offset="1" stop-color="#c77d89"/>
-            </linearGradient>
-          </defs>
-          <path class="bridge-orbit orbit-a" d="M22 40 C146 88 12 145 136 188 S14 292 138 326"/>
-          <path class="bridge-orbit orbit-b" d="M138 40 C14 94 148 148 24 192 S148 287 22 326"/>
-          <path class="bridge-axis" d="M80 28 L80 334"/>
-          <circle class="bridge-particle p1" cx="80" cy="52" r="5"/>
-          <circle class="bridge-particle p2" cx="80" cy="180" r="4"/>
-          <circle class="bridge-particle p3" cx="80" cy="308" r="5"/>
-        </svg>
-        <button id="bridge-mode" class="bridge-control" type="button" aria-label="Change research transport direction">
-          <span>⟷</span><small>closed research loop</small>
-        </button>
-        <div class="bridge-caption" aria-hidden="true"><span>SOURCE</span><span>EXECUTION</span></div>
-      </div>
-
-      <article class="plane-node hf-plane">
-        <p class="kicker">実 · model / data / Space plane</p>
-        <h2>Hugging Face</h2>
-        <p>Selected public execution artifacts accompany the corresponding source investigations. Model release and execution do not, by themselves, validate a research claim.</p>
-        <div class="plane-tags"><span>models</span><span>datasets</span><span>Spaces</span><span>runs</span></div>
-        <a href="https://huggingface.co/jesusvilela/manifoldgl">inspect IGBundle model artifact ↗</a>
-      </article>
-    </section>
-
-    <section id="science-cycle" class="panel science-cycle" aria-labelledby="cycle-title">
-      <header class="cycle-head">
-        <div>
-          <p class="kicker">research method · bounded reflexive cycle</p>
-          <h2 id="cycle-title">Make the claim earn its shape.</h2>
-        </div>
-        <p>One pass to construct. One pass to attack. Style may improve transport; it may not promote evidence.</p>
-      </header>
-
-      <div class="cycle-layout">
-        <div class="cycle-graph-wrap">
-          <svg id="cycle-graph" class="cycle-graph" viewBox="0 0 620 620" role="img" aria-labelledby="cycle-graph-title cycle-graph-desc">
-            <title id="cycle-graph-title">Interactive research evidence cycle</title>
-            <desc id="cycle-graph-desc">Eight selectable stages from question through evidence gate.</desc>
-            <defs>
-              <radialGradient id="cycle-glow"><stop offset="0" stop-color="#72a8b2" stop-opacity=".22"/><stop offset="1" stop-color="#080b12" stop-opacity="0"/></radialGradient>
-              <linearGradient id="cycle-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8dcc2"/><stop offset=".5" stop-color="#72a8b2"/><stop offset="1" stop-color="#c77d89"/></linearGradient>
-            </defs>
-            <circle cx="310" cy="310" r="286" fill="url(#cycle-glow)"/>
-            <circle class="cycle-ring outer" cx="310" cy="310" r="240"/>
-            <circle class="cycle-ring inner" cx="310" cy="310" r="150"/>
-            <path class="cycle-flow" d="M310 70 A240 240 0 1 1 309 70"/>
-
-            <g class="cycle-node active" data-cycle-step="question" role="button" tabindex="0" aria-label="Question: state the claim"><circle cx="310" cy="70" r="34"/><text x="310" y="67">問</text><text class="node-label" x="310" y="91">QUESTION</text></g>
-            <g class="cycle-node" data-cycle-step="operationalize" role="button" tabindex="0" aria-label="Operationalize: define observables and assumptions"><circle cx="480" cy="140" r="34"/><text x="480" y="137">定</text><text class="node-label" x="480" y="161">DEFINE</text></g>
-            <g class="cycle-node" data-cycle-step="baseline" role="button" tabindex="0" aria-label="Control: freeze matched baselines"><circle cx="550" cy="310" r="34"/><text x="550" y="307">対</text><text class="node-label" x="550" y="331">CONTROL</text></g>
-            <g class="cycle-node" data-cycle-step="instrument" role="button" tabindex="0" aria-label="Build: create a reconstructable instrument"><circle cx="480" cy="480" r="34"/><text x="480" y="477">造</text><text class="node-label" x="480" y="501">BUILD</text></g>
-            <g class="cycle-node" data-cycle-step="measure" role="button" tabindex="0" aria-label="Measure: record bounded observations"><circle cx="310" cy="550" r="34"/><text x="310" y="547">測</text><text class="node-label" x="310" y="571">MEASURE</text></g>
-            <g class="cycle-node" data-cycle-step="attack" role="button" tabindex="0" aria-label="Attack: challenge the interpretation"><circle cx="140" cy="480" r="34"/><text x="140" y="477">破</text><text class="node-label" x="140" y="501">ATTACK</text></g>
-            <g class="cycle-node" data-cycle-step="replicate" role="button" tabindex="0" aria-label="Replicate: test robustness across reconstructions"><circle cx="70" cy="310" r="34"/><text x="70" y="307">復</text><text class="node-label" x="70" y="331">REPLICATE</text></g>
-            <g class="cycle-node" data-cycle-step="gate" role="button" tabindex="0" aria-label="Evidence gate: promote, hold, or retire"><circle cx="140" cy="140" r="34"/><text x="140" y="137">証</text><text class="node-label" x="140" y="161">GATE</text></g>
-
-            <circle id="cycle-spark" class="cycle-spark" cx="310" cy="70" r="8"/>
-            <g class="cycle-core" aria-hidden="true">
-              <text x="310" y="292">A³</text>
-              <text class="core-small" x="310" y="318">ASSUMPTION</text>
-              <text class="core-small" x="310" y="338">ARTIFACT · ATTACK</text>
-            </g>
-          </svg>
-          <div class="cycle-controls">
-            <button id="cycle-run" type="button">run one cycle</button>
-            <button id="cycle-reset" type="button">reset</button>
-          </div>
-        </div>
-
-        <aside id="cycle-detail" class="cycle-detail" aria-live="polite">
-          <div class="cycle-detail-top"><span id="cycle-evidence" class="evidence-pill">H</span><span id="cycle-index">01 / 08</span></div>
-          <h3 id="cycle-step-title">Question</h3>
-          <p id="cycle-step-body">State the phenomenon or claim before the story around it.</p>
-          <dl class="cycle-contract">
-            <div><dt>output</dt><dd id="cycle-output">A claim narrow enough to test.</dd></div>
-            <div><dt>kill condition</dt><dd id="cycle-kill">A result that would make the favored interpretation untenable.</dd></div>
-            <div><dt>remainder</dt><dd id="cycle-remainder">Unknowns remain explicit rather than being filled by narrative.</dd></div>
-          </dl>
-        </aside>
-      </div>
-
-      <div class="evidence-rail" aria-label="Evidence lattice">
-        <button type="button" data-evidence="P"><strong>P</strong><span>proved</span></button>
-        <button type="button" data-evidence="A"><strong>A</strong><span>axiomatized</span></button>
-        <button type="button" data-evidence="M"><strong>M</strong><span>measured</span></button>
-        <button type="button" data-evidence="H"><strong>H</strong><span>hypothesis</span></button>
-        <button type="button" data-evidence="S"><strong>S</strong><span>semantic</span></button>
-        <button type="button" data-evidence="R"><strong>R</strong><span>retired</span></button>
-        <p id="evidence-note">Select a label to inspect what it licenses — and what it does not.</p>
-      </div>
-    </section>
-
-    <section id="cosmos" class="cosmos" aria-labelledby="map-title">
-      <header class="cosmos-head">
-        <div>
-          <p class="kicker">conceptual research manifold · curated projection</p>
-          <h2 id="map-title">One identity. Many coordinate systems.</h2>
-        </div>
-        <p>Move between selected, inspectable research artifacts and one associated model release. The projection is a navigational metaphor, not a claimed mathematical embedding.</p>
-      </header>
-      <div class="cosmos-switch" role="group" aria-label="Visualization dataset">
-        <button class="active" type="button" data-cosmos="identity">identity manifold</button>
-        <button type="button" data-cosmos="public">curated studies</button>
-        <button type="button" data-cosmos="live">verify public sources</button>
-      </div>
-      <div class="cosmos-stage">
-        <canvas id="research-cosmos" aria-label="Interactive hyperbolic research tree"></canvas>
-        <div class="cosmos-chrome" aria-hidden="true">
-          <span>∞ / JESÚS × DOJO-1</span>
-          <span id="projection-label">CONCEPTUAL PROJECTION</span>
-          <span>2026 · EVIDENCE BOUND</span>
-        </div>
-        <aside id="node-detail" class="node-detail" aria-live="polite">
-          <span class="node-index">00 · ORIGIN</span>
-          <h3>Jesús × Dojo-1 / research identity</h3>
-          <p>A human-controlled interface joining proof, geometry, systems,
-            adversarial verification, and two public publication substrates.</p>
-          <small>hover · focus · touch a node</small>
-        </aside>
-        <div id="live-state" class="live-state" aria-live="polite">local public projection</div>
-      </div>
-      <div class="cosmos-legend" aria-label="Research tree legend">
-        <span><i class="analytic"></i>analytic</span>
-        <span><i class="algebraic"></i>algebraic</span>
-        <span><i class="architectural"></i>architectural</span>
-        <span><i class="boundary"></i>boundary</span>
-      </div>
-    </section>
-
-    <section class="manifesto" aria-labelledby="manifesto-title">
-      <p class="manifesto-mark" aria-hidden="true">未来</p>
-      <div>
-        <p class="kicker">scientific imagination · public evidence</p>
-        <h2 id="manifesto-title">The web is the living sense of discovery.</h2>
-      </div>
-      <p>Not a museum of finished objects: a changing coordinate system for
-        proof, doubt, geometry, code, and the relationships between them.
-        Awe opens attention. Measurement keeps it honest.</p>
-    </section>
-
-    <section class="panel identity" aria-labelledby="identity-title">
-      <div>
-        <p class="kicker">digital ego · human controlled</p>
-        <h2 id="identity-title">A stable orientation, not an artificial authority.</h2>
-      </div>
-      <div class="identity-grid">
-        <p><strong>Center</strong><br />Ask the question before narrating the answer.</p>
-        <p><strong>Memory</strong><br />Keep lineage, assumptions, and failed routes visible.</p>
-        <p><strong>Doubt</strong><br />Expose falsifiers and matched nulls.</p>
-        <p><strong>Boundary</strong><br />Publish only deliberate, inspectable artifacts.</p>
-      </div>
-    </section>
-
-    <footer class="site-footer"><p>Found a counterexample, a broken link, or an assumption worth questioning? The correction is part of the work.</p><a href="https://github.com/jesusvilela/jesusvilela.github.io/issues">Open a site issue ↗</a><a href="https://github.com/jesusvilela">Find me on GitHub ↗</a></footer>
-  </main>
-  <script src="viz.js"></script>
-  <script src="science.js"></script>
-  <script type="module" src="hero-universe.js"></script>
-</body>
-</html>
+<a class="skip" href="#work">Skip to research</a>
+<header><a class="brand" href="./"><svg viewBox="0 0 50 50" width="43" height="43" aria-hidden="true"><path fill="currentColor" d="M37 9C19 -3 0 14 6 32S42 51 46 27C48 16 41 9 37 8C50 26 38 41 23 40C6 38 6 14 24 10Q29 9 37 12L33 9Z"/><circle cx="26" cy="25" r="2" fill="#efb388"/></svg>Jesús Vilela <span>Dojo-1</span></a>
+<nav aria-label="Main"><a href="#work">Research</a><a href="#method">Method</a><a href="https://github.com/jesusvilela">GitHub ↗</a></nav></header>
+<main>
+<section id="opening">
+<div class="intro">
+<div class="label"><i></i> Independent research &nbsp; / &nbsp; 静けさ</div>
+<h1>What remains true<br>when the <em>representation</em><br>changes?</h1>
+<p>I move between mathematics, geometric AI and software. When an idea travels from one to another, I want to know what survives the journey and what we quietly left behind.</p>
+<a class="enter" href="#work">Explore the research <span>↓</span></a>
+</div>
+<figure><canvas id="knot" width="960" height="900" aria-label="A family of trefoil curves seen from a rotating viewpoint"></canvas>
+<figcaption><span>Fig. 01 &nbsp; / &nbsp; Trefoil</span><input aria-label="Projection angle in degrees" type="range" min="0" max="359" value="18"><button id="motion">Pause</button></figcaption>
+</figure>
+</section>
+<section id="work" aria-label="Public research">
+<div class="bar"><nav aria-label="Research views" id="views">
+<a href="#atlas">Atlas</a><a href="#manifold">Manifold</a><a href="#chronicle">Chronicle</a><a href="#evidence">Evidence</a></nav>
+<label class="search"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg><input type="search" aria-label="Search public work" placeholder="Search research"></label></div>
+<div class="sectionhead"><div><div class="label" id="number"></div><h2 id="heading">Public research</h2></div><p id="guide"></p></div>
+<div id="status" role="status">Checking public sources…</div>
+<noscript>Enable JavaScript to check repository visibility and explore the four views.</noscript>
+<div id="results"></div>
+</section>
+<section id="method"><div class="label">Method &nbsp; / &nbsp; 道</div>
+<blockquote>“The representation is not the represented.”</blockquote>
+<div class="columns"><p>I start with an intuition. Then I try to find the smallest example that could betray it. Sometimes a change of coordinates makes the mistake visible. Sometimes a machine checks every step and the mistake is in the question I asked it.</p>
+<p>I choose the questions and direct the work. AI systems assist with derivations, code and verification. I keep corrections beside the results they qualify. Independent review remains a separate undertaking.</p></div>
+</section>
+</main>
+<footer><span>Jesús Vilela Jato · Dojo-1</span><a href="https://github.com/jesusvilela/jesusvilela.github.io/issues">Suggest a correction ↗</a><a href="#opening">Back to top ↑</a></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Close details">Close ×</button></form><article></article></dialog>
+</body></html>
